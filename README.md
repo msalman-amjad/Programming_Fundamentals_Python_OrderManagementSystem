@@ -122,65 +122,65 @@ while True:
 4.	Function chooseorder(item_name, quantity):
 I.	If item_name exists in orders:
         		Increment orders[item_name] by quantity
-II.	Else:
-        		Set orders[item_name] to quantity
+    II.	Else:
+            		Set orders[item_name] to quantity
 5.	Function vieworder():
 I.	If orders is empty:
         		Print "No orders yet."
-II.	 Else:
-        		Print "YOUR ORDER:"
+    II.	 Else:
+            		Print "YOUR ORDER:"
 6.	For each item, quantity in orders:
             		For each menu_item in menu:
                 			If menu_item['name'] equals item:
                     			Print quantity, item, and total price (quantity * menu_item['price'])
                     			Break
 7.	Function cal_total():
-I.	Set total to 0
-II.	For each item, quantity in orders:
-        		For each menu_item in menu:
-            If menu_item['name'] equals item:
-                Add menu_item['price'] * quantity to total
-                Break
-III.	  Set tax to 15% of total
-IV.	Set gtotal to total + tax
-V.	Call vieworder()
-VI.	Print total, tax, and grand total (gtotal)
-VII.	Print "Thank You for Choosing Jhonny's Restaurant"
-8.	Function main():
-I.	Print "WELCOME TO JHONNY'S RESTAURANT"
-II.	PROMPT user if they want to view the menu ("yes" or "no")
-III.	If user responds "yes":
-a.	For each item in menu
-Print item['name'] and item['price']
-IV.	   Else:
-        		Print "Please Press 0 to exit!"
-
-V.	While True:
-        		Print menu options:
-            		            1. Add Order
-            2. View Orders
-            3. Calculate Total
-            0. Exit
-VI.	Get user choice
-VII.	 If choice == 1:
-a.	While True:
-                PROMPT user for item_name
-                Convert item_name to lowercase
-                If item_name exists in menu:
-                    PROMPT user for quantity
-                    Call chooseorder(item_name, quantity)
+    I.	Set total to 0
+    II.	For each item, quantity in orders:
+            		For each menu_item in menu:
+                If menu_item['name'] equals item:
+                    Add menu_item['price'] * quantity to total
                     Break
-VIII.	Else:
+    III.	  Set tax to 15% of total
+    IV.	Set gtotal to total + tax
+    V.	Call vieworder()
+    VI.	Print total, tax, and grand total (gtotal)
+    VII.	Print "Thank You for Choosing Jhonny's Restaurant"
+8.	Function main():
+    I.	Print "WELCOME TO JHONNY'S RESTAURANT"
+    II.	PROMPT user if they want to view the menu ("yes" or "no")
+    III.	If user responds "yes":
+        a.	For each item in menu
+            Print item['name'] and item['price']
+    IV.	   Else:
+                Print "Please Press 0 to exit!"
+    
+    V.	While True:
+            Print menu options:
+                1. Add Order
+                2. View Orders
+                3. Calculate Total
+                0. Exit
+    VI.	Get user choice
+    VII.	 If choice == 1:
+        a.	While True:
+                        PROMPT user for item_name
+                        Convert item_name to lowercase
+                        If item_name exists in menu:
+                            PROMPT user for quantity
+                            Call chooseorder(item_name, quantity)
+                            Break
+    VIII.	Else:
                     	Print "INVALID CHOICE\nPlease Choose Correct Option"
-IX.	Else if choice == 2:
-            	Call vieworder()
-X.	Else if choice == 3:
-            	Call cal_total()
-XI.	Else if choice == 0:
-            	Call cal_total()
-            Break
-XII.	Else:
-            Print "Wrong Choice, Please Choose the Correct Option"
+    IX.	Else if choice == 2:
+                	Call vieworder()
+    X.	Else if choice == 3:
+                	Call cal_total()
+    XI.	Else if choice == 0:
+                	Call cal_total()
+                Break
+    XII.	Else:
+                Print "Wrong Choice, Please Choose the Correct Option"
 
 9.	If script is executed directly:
     		Call main()
